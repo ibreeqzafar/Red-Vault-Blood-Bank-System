@@ -10,7 +10,6 @@
   <img src="https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/Interface-Console-1f1f1f?style=for-the-badge&logo=windowsterminal&logoColor=white" alt="Console">
   <img src="https://img.shields.io/badge/Data%20Structures-4-E5383B?style=for-the-badge" alt="4 data structures">
-  <img src="https://img.shields.io/badge/Team-7%20Members-2E7D32?style=for-the-badge" alt="Team of 7">
   <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" alt="Completed">
 </p>
 
@@ -25,14 +24,13 @@
 
 Blood banks that track donors, stock and patient requests by hand work slowly and make mistakes. **Red Vault** shows how a computerized system can handle this work, with a different data structure chosen for each job.
 
-Built as a team project for **SE-451: Data Structures and Applications** at UBIT, University of Karachi.
+Developed for **SE-451: Data Structures and Applications** at UBIT, University of Karachi.
 
 <table align="center">
   <tr>
     <td align="center"><h2>4</h2>Data structures</td>
     <td align="center"><h2>16</h2>Menu operations</td>
     <td align="center"><h2>~720</h2>Lines of C++</td>
-    <td align="center"><h2>7</h2>Team members</td>
   </tr>
 </table>
 
@@ -217,22 +215,6 @@ Red-Vault-Blood-Bank-System/
 - [ ] Match compatible blood types (for example O- in emergencies)
 - [ ] Accept blood groups in any letter case
 - [ ] Add a graphical interface
-
----
-
-## 👩‍💻 Team
-
-Built by seven students for **SE-451, Data Structures and Applications**, under the supervision of **Ms. Farheen Faisal**, UBIT, University of Karachi (April 2026).
-
-| Name | Role |
-|---|---|
-| Abeera Faiz | Group Leader |
-| Anousha Farhan | Team Member |
-| Azwa Ahmed | Team Member |
-| Muzna Naveed | Team Member |
-| **Umamah Ibreeq Zafar** | Team Member |
-| Urwa Munawar | Team Member |
-| Waniya Ashraf | Team Member |
 
 ---
 
